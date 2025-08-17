@@ -1,0 +1,7 @@
+venv/
+log.txt
+*.log
+__pycache__/
+*.pyc
+.vscode/
+.idea/
